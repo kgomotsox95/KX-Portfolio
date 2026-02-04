@@ -1,0 +1,7 @@
+{
+  "name": "Kgomotso Xaba Portfolio",
+  "description": "A vibrant, modern professional portfolio for Kgomotso Xaba, an IT Professional specializing in tech support, project management, and software development.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
